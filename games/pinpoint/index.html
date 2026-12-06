@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="Crack a seven-digit PIN in five guesses. Follow the yellow clues and lock in green digits in PINpoint, a free browser puzzle.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mind Mingle">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="PINpoint - Crack the Seven-Digit PIN">
+    <meta property="og:description" content="Seven digits. Five chances. Follow yellow clues, lock in green digits, and crack the hidden PIN in this free browser puzzle.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="PINpoint - Crack the Seven-Digit PIN">
+    <meta name="twitter:description" content="Can you crack a seven-digit PIN in five guesses? Play PINpoint free at Mind Mingle.">
+    <title>PINpoint - Crack the Seven-Digit PIN</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.min.css">
+    <script src="../../social.min.js" defer></script>
+    <script src="game.min.js" defer></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JBMJZTM8Q4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JBMJZTM8Q4');
+    </script>
+  </head>
+  <body>
+    <main class="game-shell">
+      <details class="page-share" data-share-panel data-share-name="PINpoint" data-share-context="game" data-share-title="PINpoint - Crack the Seven-Digit PIN" data-share-text="Seven digits. Five chances. Can you crack the hidden PIN? Play PINpoint free at Mind Mingle!" open>
+        <summary aria-label="Open sharing options"><svg class="stroke-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 13v6h14v-6"/></svg><span>Share</span></summary>
+        <div class="page-share-menu">
+          <span>Share PINpoint</span>
+          <div class="share-buttons" data-share-buttons></div>
+          <small data-share-feedback role="status" aria-live="polite"></small>
+        </div>
+      </details>
+      <a class="home-link" href="../../index.html">&larr; Mind Mingle</a>
+      <header>
+        <p class="eyebrow">Seven digits. Five chances.</p>
+        <h1>PIN<span>point</span></h1>
+        <p class="intro">Find the hidden PIN, one clue at a time.</p>
+      </header>
+      <section class="puzzle" aria-label="PIN puzzle">
+        <h2>The hidden PIN</h2>
+        <div id="secret-row" class="digit-row" role="group" aria-label="Discovered PIN digits"></div>
+        <div class="progress"><span id="attempt-count"></span><span id="found-count"></span></div>
+        <div id="guesses" aria-label="Previous guesses"></div>
+        <form id="guess-form" novalidate>
+          <label id="guess-label">Your guess</label>
+          <div id="input-row" class="digit-row" role="group" aria-labelledby="guess-label" aria-describedby="input-help"></div>
+          <p id="input-help">Type or paste 7 digits. Green digits are filled in and locked.</p>
+          <button class="primary-button" type="submit">Check PIN <span aria-hidden="true">&rarr;</span></button>
+        </form>
+        <p id="game-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div id="result-share" class="share-panel" data-share-panel data-share-name="PINpoint" data-share-context="game_result" data-share-title="My PINpoint result" data-share-text="" hidden>
+          <span>Share your result</span>
+          <div class="share-buttons" data-share-buttons></div>
+          <small data-share-feedback role="status" aria-live="polite"></small>
+        </div>
+        <button id="restart" class="restart-button" type="button">New PIN</button>
+      </section>
+      <section class="instructions" aria-labelledby="rules-title">
+        <h2 id="rules-title">Every digit is a clue</h2>
+        <div class="legend"><span class="legend-cell correct">7</span><p><strong>Green: right spot.</strong> Revealed above and locked in every new guess.</p></div>
+        <div class="legend"><span class="legend-cell present">3</span><p><strong>Yellow: wrong spot.</strong> This digit belongs somewhere else.</p></div>
+        <div class="legend"><span class="legend-cell absent">0</span><p><strong>Gray: no match.</strong> There is no remaining copy of this digit in the PIN.</p></div>
+        <p>Digits can repeat, and the PIN can start with 0. Find all seven in the right order within five guesses to win.</p>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,1 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f1e7">
+    <meta name="description" content="Mind Mingle: a growing collection of free browser games. Pick a game and give your mind a little playtime.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mind Mingle">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Mind Mingle - Play a Little. Think a Lot.">
+    <meta property="og:description" content="Free browser games for a little playtime with your mind. Merge numbers in Tiny Tail or crack the seven-digit PIN in PINpoint.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mind Mingle - Play a Little. Think a Lot.">
+    <meta name="twitter:description" content="Pick your next challenge: Tiny Tail, PINpoint, and more free browser games.">
+    <title>Mind Mingle - Play a Little. Think a Lot.</title>
+    <link rel="icon" href="games/tiny-tail/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.min.css">
+    <script src="social.min.js" defer></script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JBMJZTM8Q4"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-JBMJZTM8Q4');
+    </script>
+  </head>
+  <body>
+    <main class="home-shell">
+      <details class="page-share" data-share-panel data-share-name="Mind Mingle" data-share-context="website" data-share-title="Mind Mingle - Play a Little. Think a Lot." data-share-text="Give your mind a little playtime! Try Tiny Tail, PINpoint, and more free browser games at Mind Mingle." open>
+        <summary aria-label="Open sharing options"><svg class="stroke-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M5 13v6h14v-6"/></svg><span>Share</span></summary>
+        <div class="page-share-menu">
+          <span>Share Mind Mingle</span>
+          <div class="share-buttons" data-share-buttons></div>
+          <small data-share-feedback role="status" aria-live="polite"></small>
+        </div>
+      </details>
+      <header>
+        <p class="eyebrow">Little games. Big possibilities.</p>
+        <h1>Mind <span>Mingle</span></h1>
+        <p class="intro">A little playtime for your mind. Choose a game, settle in, and see where your next move takes you.</p>
+      </header>
 
+      <section aria-labelledby="games-title">
+        <h2 id="games-title">Pick your next challenge</h2>
+        <div class="game-grid">
+          <article class="game-card">
+            <div class="tile-preview" aria-hidden="true"><span>1</span><span>2</span><span>3</span></div>
+            <p class="eyebrow">Numbers / Strategy</p>
+            <h3>Tiny Tail</h3>
+            <p>Merge equal or consecutive numbers, hit exact targets, and see if you can unlock Pro mode.</p>
+            <a class="play-link" href="games/tiny-tail/index.html">Play Tiny Tail <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="game-card">
+            <div class="tile-preview pin-preview" aria-hidden="true"><span>7</span><span>?</span><span>3</span></div>
+            <p class="eyebrow">Numbers / Deduction</p>
+            <h3>PINpoint</h3>
+            <p>Crack a seven-digit PIN in five guesses. Follow yellow clues and lock green digits into place.</p>
+            <a class="play-link" href="games/pinpoint/index.html">Play PINpoint <span aria-hidden="true">&rarr;</span></a>
+          </article>
+          <article class="game-card coming-soon">
+            <div class="future-preview" aria-hidden="true">?</div>
+            <p class="eyebrow">More to explore</p>
+            <h3>Your next favorite</h3>
+            <p>This collection is just getting started. More games will join Tiny Tail and PINpoint here.</p>
+            <span class="soon-label">Coming soon</span>
+          </article>
+        </div>
+      </section>
+
+      <footer>Pick a game. Make your move. Have fun.</footer>
+    </main>
+  </body>
+</html>
